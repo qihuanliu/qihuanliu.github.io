@@ -1,0 +1,62 @@
+@font-face {
+  font-family: TianCha;
+  src: url("fonts/tiancha-sub.woff2?v=4") format("woff2");
+  font-display: swap;
+}
+
+.wx-lo {
+  --wx-lo-hand: TianCha, "Kaiti SC", cursive;
+}
+.wx-lo-svg .wl-label-heading { font-family: var(--wx-lo-hand); }
+.wx-lo-svg .wl-label-body { font-family: "PingFang SC", var(--v2-prose); font-weight: 400; }
+.case-page.case-v2.wx .wx-lo .wx-lo-key {
+  color: var(--v2-primary);
+  font: 400 13px/1.3 "PingFang SC", var(--v2-prose);
+}
+.case-page.case-v2.wx .wx-lo-key strong {
+  margin-bottom: 6px;
+  font: 400 14px/1 var(--wx-lo-hand);
+}
+
+.wx .case-hero .meta { text-align: center; }
+.case-page.case-v2.wx .case-hero p.sub { text-align: center; text-wrap: balance !important; }
+.wx-sc-comparison { display: grid; gap: var(--v2-group-near); }
+.case-page.case-v2.wx .wx-sc-group h4 {
+  margin: 0;
+  color: var(--v2-primary);
+  font: 500 var(--v2-subtitle) var(--v2-sans);
+}
+.case-page.case-v2.wx .wx-sc-group > p {
+  margin: var(--v2-space-2) 0 0;
+  color: var(--v2-secondary);
+  font: 300 var(--v2-body) var(--v2-prose);
+}
+.wx .wx-sc-group > .wx-shot { margin: var(--v2-space-4) 0 0; }
+.wx .wx-split > .wx-float-shot { width: 100%; overflow: visible; }
+.wx .wx-float-shot > picture > img {
+  /* Match the WebP's alpha corners for the opaque JPEG fallback. */
+  border-radius: var(--wx-shot-radius-x, 2.05%) / var(--wx-shot-radius-y) !important;
+  filter:
+    drop-shadow(0 1px 2px rgb(0 0 0 / .02))
+    drop-shadow(0 10px 28px rgb(0 0 0 / .03))
+    drop-shadow(0 28px 56px rgb(0 0 0 / .045));
+}
+@media (min-width: 861px) {
+  /* Copy ~30%, image ~70%. */
+  .wx .wx-split { grid-template-columns: minmax(0, 3fr) minmax(0, 7fr); }
+  .wx .wx-split--rev { grid-template-columns: minmax(0, 7fr) minmax(0, 3fr); }
+}
+
+.wx-dx-stack { display: grid; gap: var(--v2-group-near); }
+.wx-diagnostic h3 {
+  margin: 0 0 var(--v2-space-2);
+  color: var(--v2-primary);
+  font: 500 var(--v2-block-title) var(--v2-prose);
+}
+.wx .wx-diagnostic header p {
+  margin: 0;
+  color: var(--v2-secondary);
+  font: 300 var(--v2-body) var(--v2-prose);
+}
+.wx .wx-dx-shot { margin: var(--v2-space-5) 0 0; }
+.wx .wx-dx-shot img { display: block; width: 100%; height: auto; }

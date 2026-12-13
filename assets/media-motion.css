@@ -1,0 +1,14 @@
+/* LUMOS positioning Venn entrance (media-motion.js). Image entrances live in motion.css / motion.js. */
+@media (prefers-reduced-motion: no-preference) {
+  .lx-venn.vn-pending .lx-venn-svg { opacity: 0; transform: scale(.85); }
+  .lx-venn.vn-pending .v-side-l { transform: translateX(160px); }
+  .lx-venn.vn-pending .v-side-r { transform: translateX(-160px); }
+  .lx-venn.vn-pending .lx-venn-list > div { opacity: 0; transform: translateY(20px); }
+  .lx-venn.vn-in .lx-venn-svg {
+    transition: opacity 750ms cubic-bezier(.16, 1, .3, 1), transform 750ms cubic-bezier(.16, 1, .3, 1);
+  }
+  .lx-venn.vn-in :is(.v-side-l, .v-side-r) { transition: transform 750ms cubic-bezier(.16, 1, .3, 1) 40ms; }
+  .lx-venn.vn-in .lx-venn-list > div { transition: opacity 600ms var(--v2-ease-out), transform 600ms var(--v2-ease-out); }
+  .lx-venn.vn-in .lx-venn-list > div:nth-child(2) { transition-delay: 100ms; }
+  .lx-venn.vn-in .lx-venn-list > div:nth-child(3) { transition-delay: 200ms; }
+}

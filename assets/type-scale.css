@@ -1,0 +1,653 @@
+/* Type scale v3 — roles shared across the editorial pages and their themes. */
+body { font: 400 var(--v2-body) var(--en); }
+
+:is(.site-header nav a, .hx-status, .skip-link, .back) {
+  font: 500 var(--v2-ui) var(--en), var(--zh);
+}
+.site-header .nav-links a:not([aria-current]) { font-weight: 300; }
+.home .contact-list strong { font: 500 var(--v2-block-title) var(--en), var(--zh); }
+.home .link-arrow.skill-cta { font: 500 var(--v2-ui) var(--v2-sans); }
+.skills-page .skills-playground #skills-slogan { font: 600 var(--v2-title) var(--skills-display); }
+.skills-page :is(.skills-label, .skills-deck) { font: 500 var(--v2-meta) var(--en), var(--zh); }
+.skills-page .skills-label { color: var(--v2-tertiary); }
+.skills-page .skills-deck { color: var(--v2-secondary); font-weight: 300; }
+.skills-page :is(.skills-pill, .skills-footer-top, .skills-open) { font: 500 var(--v2-ui) var(--en), var(--zh); }
+.skills-page .skills-footer-top { font-weight: 300; }
+
+.case-page.case-v2 .case-main p:not(.eyebrow, .label, .lx-comp-items) {
+  font: 300 var(--v2-body) var(--v2-prose);
+}
+.case-page.case-v2 :is(.lx-sec-title, .sec-head) > p:not(.eyebrow) {
+  font: 300 var(--v2-body) var(--v2-prose);
+}
+.case-page.case-v2 :is(.lx-hero, .case-hero) .sub {
+  font: 300 var(--v2-lead) var(--v2-prose);
+}
+.case-page.case-v2 :is(p.eyebrow, .solution-copy > .label) {
+  font: 500 var(--v2-meta) var(--v2-sans);
+}
+.case-page.case-v2 :is(.lx-comp-items, .rc-kpi-d, .rc-step span, .hr-rs2-list li > span, .hr-pr2-legend li > span) {
+  font: 300 var(--v2-compact) var(--v2-prose);
+}
+.case-page.case-v2 :is(.lx-closing, .closing) p {
+  color: var(--v2-secondary);
+  font: 300 var(--v2-chapter) var(--v2-prose);
+}
+.case-page.case-v2 :is(.lx-goals, .lx-research, .goal-table, .wx-val) h3 {
+  font: 550 var(--v2-subtitle) var(--v2-sans);
+}
+.case-page.case-v2 :is(.case-main h4, .rc-kpi-t, .lx-comp-cat b, .rc-step b) {
+  font: 550 var(--v2-subtitle) var(--v2-sans);
+}
+.case-page.case-v2 :is(.lx-metrics, .metrics, .wx-big) b,
+.case-page.case-v2 .rc-kpi-n {
+  font: 500 var(--v2-feature) var(--v2-sans);
+}
+.case-page.case-v2 :is(.lx-metrics, .metrics) span {
+  font: 300 var(--v2-caption) var(--v2-prose);
+}
+.case-page.case-v2 :is(.next .prev, .next .nxt),
+.case-page.sk-page .next a {
+  font: 600 var(--v2-block-title) var(--zh);
+}
+
+.nb .nb-head .nb-lede { font: 300 var(--v2-body) var(--v2-prose); }
+.nb :is(.nb-card > p:not([class]), .nb-note > p:not([class]), .nb-step > p:not([class]), .nb-bh p:not(.nb-label), .nb-method p:not([class])) {
+  font-weight: 300;
+}
+.nb :is(.nb-method h4, .nb-flow-v, .nb-pick) { font: 550 var(--v2-subtitle) var(--zh); }
+.nb .nb-eq { font: 500 var(--v2-block-title) var(--mono); }
+.nb .nb-closing > p:first-child { color: var(--v2-secondary); font: 300 var(--v2-chapter) var(--serif); }
+.nb :is(.nb-label, .nb-card dt, .nb-card header span, .sk-files-group p) {
+  font: 500 var(--v2-meta) var(--mono);
+}
+.nb :is(.nb-paper .sk-table td, .sk-viewer pre) { font: 400 var(--v2-compact) var(--mono); }
+.nb .nb-paper .sk-table td:not(:first-child, :nth-child(2)) { font-weight: 300; }
+.nb .nb-paper .nb-req { font-weight: 400; }
+.nb :is(.nb-paper .sk-table th, .nb-tpl figcaption span) { font: 500 var(--v2-caption) var(--mono); }
+.nb :is(.nb-note .nb-q, .nb-files-wrap .sk-files-group p, .sk-viewer header span, .nb-paper .sk-table th) {
+  color: var(--v2-secondary) !important;
+  font-weight: 300;
+}
+.nb :is(.nb-link, .nb-files-more a, .sk-files button) { font: 500 var(--v2-ui) var(--zh); }
+.nb .sk-files button:not([aria-pressed="true"]) { font-weight: 300; }
+.wk :is(.wk-challenges p, .wk-steps p, .wk-tk-meta p:not(.wk-tk-n, .wk-tk-k)) {
+  font: 300 var(--v2-compact) var(--zh);
+}
+.wk .wk-section-head > p { font: 300 var(--v2-body) var(--zh); }
+.wk :is(h4, .wk-rank li) { font: 500 var(--v2-subtitle) var(--zh); }
+.wk :is(.wk-label, .wk-tk-k, .wk-tk-n, .wk-type-name, .sk-files-group p) {
+  font: 500 var(--v2-meta) var(--mono);
+}
+.wk :is(.wk-space, .wk-radius) li, .wk :is(.wk-sw li, .wk-type-t td, .wk-type-t th) {
+  font: 400 var(--v2-caption) var(--mono);
+}
+.wk .wk-section .wk-summary { font: 400 var(--v2-compact) var(--zh); }
+.wk .sk-viewer pre { font: 300 var(--v2-compact) var(--mono); }
+.wk .sk-viewer pre code { font: inherit; }
+.wk .wk-closing p:first-child { color: var(--v2-secondary); font: 300 var(--v2-chapter) var(--zh); }
+.wk :is(.sk-flow .sk-flow-foot, .sk-files .sk-files-group p, .wk-type-t :is(td:not(.wk-type-s), th), .wk-sw li, .wk-sw code) {
+  color: var(--v2-secondary);
+  font-weight: 300;
+}
+
+/* Prose follows the content box. Labels and illustrated notebook annotations are not prose. */
+:is(.home p:not(.hx-status, .bridge-tags, .section-label),
+    .skills-card-copy p,
+    .about-main :is(.about-bio p, .center-head h2 + p, .approach-grid p, .journey-copy, .impact-item .detail),
+    .case-page.case-v2 p:not(.eyebrow, .label),
+    .nb p:not(.nb-label, .nb-num, .nb-hand, .nb-receipt p, .nb-flow-v, .nb-eq, .sk-files-group p),
+    .wk .case-main p:not(.wk-hand, .wk-label, .wk-tk-n, .wk-tk-k, .wk-aa, .wk-type-name, .sk-files-group p)) {
+  max-inline-size: none !important;
+  max-width: none !important;
+  min-inline-size: 0;
+  justify-self: stretch;
+  text-align: start;
+  text-wrap: wrap !important;
+  word-break: normal !important;
+  overflow-wrap: anywhere !important;
+  line-break: strict;
+}
+:is(.case-page.case-v2 :is(.lx-closing, .closing), .nb .nb-closing, .wk .wk-closing) p {
+  text-align: center;
+}
+.prose-end { white-space: nowrap; }
+
+/* Inline prose is not a sibling label, even inside labeled cards. */
+:is(.home p:not(.hx-status, .bridge-tags, .section-label),
+    .skills-card-copy p,
+    .about-main :is(.about-bio p, .center-head h2 + p, .approach-grid p, .journey-copy, .impact-item .detail),
+    .case-page.case-v2 p:not(.eyebrow, .label),
+    .nb p:not(.nb-label, .nb-num, .nb-hand, .nb-receipt p, .nb-flow-v, .nb-eq, .sk-files-group p),
+    .wk .case-main p:not(.wk-hand, .wk-label, .wk-tk-n, .wk-tk-k, .wk-aa, .wk-type-name, .sk-files-group p)) span,
+span.prose-end {
+  color: inherit !important;
+  font: inherit !important;
+  letter-spacing: inherit !important;
+}
+
+/* Paint a medium-weight hover without changing glyph advances or wrapping. */
+@media (hover: hover) {
+  body a[href]:not(:where(.skip-link, .skill-cta, .skills-open, .nb-cta, .wk-cta,
+      .nav-links [aria-current="page"], .lx-chapter-jumps a, .nb-jumps a)):hover,
+  body .impact-item > summary:hover,
+  body :is(.outline a:hover > span, .contact-list a:hover :is(strong, span)) {
+    color: #000 !important;
+    text-decoration: none !important;
+    text-shadow: -.16px 0 currentColor, .16px 0 currentColor;
+  }
+}
+
+/* Widen the gutters between information modules, not their vertical rhythm. */
+:root { --info-gutter-increase: 20px; }
+.grid-3 { column-gap: calc(28px + var(--info-gutter-increase)); }
+.grid-4 { column-gap: calc(clamp(20px, 3vw, 34px) + var(--info-gutter-increase)); }
+.grid-2 { column-gap: calc(28px + var(--info-gutter-increase)); }
+.wx .grid-3.wx-val {
+  --wx-value-gutter: calc(clamp(40px, 5vw, 64px) + var(--info-gutter-increase));
+  column-gap: var(--wx-value-gutter);
+}
+@media (min-width: 861px) {
+  .home .story { column-gap: calc(clamp(28px, 4vw, 56px) + var(--info-gutter-increase)); }
+  .home .work-index { column-gap: calc(clamp(28px, 4.4vw, 64px) + var(--info-gutter-increase)); }
+  .wx .grid-3.wx-val > article + article::before { left: calc(var(--wx-value-gutter) / -2); }
+  .wx .goal-table.gt { column-gap: calc(64px + var(--info-gutter-increase)); }
+  .wx .goal-table.gt article + article::before { left: calc((64px + var(--info-gutter-increase)) / -2); }
+  .wx .wx-split { column-gap: calc(clamp(32px, 4vw, 56px) + var(--info-gutter-increase)); }
+  .about-main .approach-grid { column-gap: calc(var(--v2-group-near) + var(--info-gutter-increase)); }
+  .lx :is(.lx-research, .lx-derive, .lx-spec) { column-gap: calc(clamp(20px, 3vw, 34px) + var(--info-gutter-increase)); }
+  .lx :is(.lx-feats, .lx-compare, .lx-research-media, .lx-vis-pair, .lx-vis-duo, .lx-vis-color),
+  .lx .lx-gallery:not(.lx-gallery--stack, .lx-gallery--fw), .lx #ix-a .lx-grid2 {
+    column-gap: calc(24px + var(--info-gutter-increase));
+  }
+  .lx .lx-gallery--fw { column-gap: calc(clamp(24px, 3vw, 36px) + var(--info-gutter-increase)); }
+  .lx :is(.lx-derive-wrap, .lx-vis-apply) { column-gap: calc(clamp(28px, 5vw, 64px) + var(--info-gutter-increase)); }
+  .wx .evidence { column-gap: calc(clamp(32px, 4vw, 56px) + var(--info-gutter-increase)); }
+  .wx .solution:not(.solution--stack) {
+    column-gap: calc(clamp(32px, 5vw, 56px) + var(--info-gutter-increase));
+  }
+  .wk .wk-tk-row { column-gap: calc(clamp(28px, 5vw, 64px) + var(--info-gutter-increase)); }
+  .lx .lx-glassref { column-gap: calc(clamp(20px, 5.9%, 64px) + var(--info-gutter-increase)); }
+  .nb .nb-notes { column-gap: calc(48px + var(--info-gutter-increase)); }
+}
+@media (min-width: 761px) {
+  :is(.home, .sk-page) .sk-cards, .sk-page .sk-tokens { column-gap: calc(clamp(28px, 3.4vw, 48px) + var(--info-gutter-increase)); }
+  .rc .rc-pair, .hr :is(.hr-pair, .hr-trio, .rc-step-figpair) {
+    column-gap: calc(clamp(16px, 2.4vw, 28px) + var(--info-gutter-increase));
+  }
+  .rc .rc-split { column-gap: calc(clamp(24px, 4vw, 56px) + var(--info-gutter-increase)); }
+  .hr .hr-rs2-list { column-gap: calc(clamp(12px, 1.6vw, 20px) + var(--info-gutter-increase)); }
+  .wk .wk-challenges { column-gap: calc(clamp(18px, 3vw, 36px) + var(--info-gutter-increase)); }
+  .nb .nb-cards, .nb .nb-steps { column-gap: calc(var(--s4) + var(--info-gutter-increase)); }
+  .nb .nb-method { column-gap: calc(var(--s3) + var(--info-gutter-increase)); }
+  .nb .nb-tpls { column-gap: calc(22px + var(--info-gutter-increase)); }
+}
+@media (min-width: 961px) {
+  .sk-page .sk-pkgs { column-gap: calc(clamp(28px, 3.4vw, 48px) + var(--info-gutter-increase)); }
+}
+@media (min-width: 561px) {
+  .lx .lx-goals { column-gap: calc(clamp(28px, 3.4vw, 48px) + var(--info-gutter-increase)); }
+  .rc .lx-goals.rc-goals5 { column-gap: calc(clamp(20px, 2.4vw, 28px) + var(--info-gutter-increase)); }
+  .rc .rc-steps, .sk-page .sk-steps { column-gap: var(--info-gutter-increase); }
+  .rc #results .rc-kpis, .rc .rc-eval3, .lx :is(.lx-metrics, .lx-comps), .nb .nb-stats { column-gap: var(--info-gutter-increase); }
+}
+
+.nb .nb-formula .nb-eq-note,
+.wx .wx-lc li > span {
+  color: var(--v2-secondary);
+  font-weight: 300;
+}
+
+
+/* Strip the media frame without changing control chrome or illustrated devices. */
+body :is(
+  figure:not(.about-card, .nb-laptop), picture, img, video,
+  .story-media, .story-video, .sk-media, .skills-media, .skill-cover,
+  .lx-shot, .lx-cs-frame, .gr-img, .wx-shot, .wx-dx-shot,
+  .rc-hero-cover, .wk-hero-visual, .cover .stage, .wx .stage
+) {
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+.case-page.case-v2.lx .lx-comp .lx-comp-items { word-break: keep-all !important; }
+
+/* Owner-requested exception to borderless media: the three LUMOS glass references keep a 20px radius. */
+body .lx-glassref :is(.gr-img, .gr-img .mm-shell, .gr-img img) { border-radius: 20px !important; }
+.case-page .lx-glassref figcaption { margin-top: calc(clamp(16px, 2.2vw, 30px) + 20px); }
+@media (max-width: 560px) { .case-page .lx-glassref figcaption { margin-top: 32px; } }
+
+/* Extra air between the bridge statement and the first case story. */
+.home section.stories { padding-top: clamp(56px, 7vw, 100px); }
+
+/* Hero tags sit centred in their thirds. */
+.home .hx-tags { justify-items: center; }
+.home .hx-tags li, .home .hx-tags li + li { padding-left: 0; white-space: nowrap; }
+
+/* Agent Skills head starts at the container edge, aligned with the cards below. */
+.home .lab-head { grid-template-columns: minmax(0, 1fr); }
+.home .lab-head > div:only-child { grid-column: auto; }
+.home .lab-head h2 + p { max-width: none; }
+
+/* LUMOS loop: a quiet filled node on hover/keyboard focus; no accent ring or frame. */
+.case-page.case-v2.lx .lx-loop .node {
+  transition: background-color 250ms var(--v2-ease-out), border-color 250ms var(--v2-ease-out), color 250ms var(--v2-ease-out);
+}
+.case-page.case-v2.lx .lx-loop li:focus-within:not(:has(.lx-loop-link:focus-visible)) .node {
+  border-color: rgba(24, 24, 24, .2);
+  color: var(--v2-tertiary);
+}
+.case-page.case-v2.lx .lx-loop li:is(:hover, :has(.lx-loop-link:focus-visible)) .node {
+  border-color: #181818;
+  background: #181818;
+  color: #fff;
+}
+.case-page.case-v2.lx .lx-loop-link { border-radius: 12px; background: none; box-shadow: none; }
+.case-page.case-v2.lx .lx-loop-link:focus:not(:focus-visible) { outline: none; }
+
+/* Closing statements stay centred; outranks the body-text start alignment. */
+body.case-page .case-main :is(.closing, .lx-closing) p { text-align: center !important; }
+
+/* Text links keep a 44px hit area but sit 20px closer to the copy above. */
+.home main .link-arrow:not(.skill-cta) { margin-top: 8px; }
+.home main .lab-head .link-arrow:not(.skill-cta) { margin-top: 24px; }
+
+/* One quiet text link for Home "View details"/"View all" and the Skills CTAs. */
+body:is(.home, .skills-page) .link-arrow.link-arrow--ui {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--v2-space-2) !important;
+  min-block-size: 44px;
+  min-height: 44px;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: none !important;
+  color: var(--v2-secondary) !important;
+  font: 300 var(--v2-ui) var(--v2-sans) !important;
+  letter-spacing: normal;
+  text-decoration: none !important;
+  text-shadow: none;
+  text-wrap: nowrap;
+  transition: none !important;
+}
+body:is(.home, .skills-page) .link-arrow.link-arrow--ui svg {
+  position: relative;
+  top: 0;
+  flex: 0 0 18px;
+  width: 18px !important;
+  height: 18px !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+  background: none !important;
+  color: currentColor !important;
+  rotate: none !important;
+  transform: none;
+  transition: transform var(--v2-hover) var(--v2-ease-out) !important;
+}
+body:is(.home, .skills-page) .link-arrow.link-arrow--ui:focus-visible { color: #000 !important; text-shadow: -.16px 0 0 #000, .16px 0 0 #000; }
+body:is(.home, .skills-page) .link-arrow.link-arrow--ui:focus-visible svg { transform: translateX(3px); }
+@media (hover: hover) and (pointer: fine) {
+  body:is(.home, .skills-page) .link-arrow.link-arrow--ui:hover,
+  body.home :is(.story, .work-index, .sk-card):hover .link-arrow.link-arrow--ui { color: #000 !important; text-shadow: -.16px 0 0 #000, .16px 0 0 #000; }
+  body:is(.home, .skills-page) .link-arrow.link-arrow--ui:hover svg,
+  body.home :is(.story, .work-index, .sk-card):hover .link-arrow.link-arrow--ui svg { transform: translateX(3px); }
+}
+.home .sk-card .link-arrow.skill-cta { margin-top: -2px; }
+
+/* Skills page: more air under the covers and above the keyword pile. */
+.skills-page .skills-card-copy { padding-top: clamp(28px, 3.2vw, 46px); }
+.skills-page .skills-pile { margin-top: clamp(40px, 5.6vw, 80px); }
+
+/* Home bridge: +60px above and a 60px longer rule (about +32px on phones). */
+.home section.bridge { margin-top: clamp(32px, 4.2vw, 60px); }
+.home section.bridge .bridge-line { block-size: clamp(48px, calc(16px + 4.2vw), 74px); }
+
+/* Home work covers zoom gently while the whole story is hovered. */
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .home :is(.story, .work-index) .story-media { overflow: hidden; }
+  .home :is(.story, .work-index) .story-media :is(video, img) { transition: transform 600ms var(--v2-ease-out); }
+  .home :is(.story, .work-index):hover .story-media :is(video, img) { transform: scale(1.04); }
+}
+
+/* Wanxiang diagnosis: violet labels for the three misalignments. */
+.case-page.case-v2.wx { --wx-rose: #6754e7; }
+.case-page.case-v2.wx #diagnosis .grid-3.ruled .idx,
+.case-page.case-v2.wx .wx-lc li > span { color: var(--wx-rose) !important; }
+
+/* LUMOS hero centred like the other case heroes. */
+.case-page.case-v2.lx.lx--chapters .lx-hero :is(p.sub, .lx-meta) { text-align: center; }
+.case-page.case-v2.lx.lx--chapters .lx-hero .lx-meta > div { justify-items: center; }
+
+/* LUMOS: glass references and the Why/How/Effect rows share one three-column grid. */
+.case-page.case-v2.lx.lx--chapters { --lx-tri-cols: repeat(3, minmax(0, 1fr)); --lx-tri-gap: calc(20px + clamp(20px, 5.9%, 64px)); }
+.case-page.case-v2.lx.lx--chapters :is(.lx-glassref, .lx-goals.lx-goals--sm) { grid-template-columns: var(--lx-tri-cols) !important; column-gap: var(--lx-tri-gap) !important; }
+.case-page .lx-glassref figcaption { margin-top: calc(clamp(16px, 2.2vw, 30px) + 44px); }
+@media (max-width: 560px) {
+  .case-page.case-v2.lx.lx--chapters :is(.lx-glassref, .lx-goals.lx-goals--sm) { grid-template-columns: 1fr !important; }
+  .case-page .lx-glassref figcaption { margin-top: 56px; }
+}
+
+/* LUMOS: no rules between blocks and decisions; spacing alone separates them. */
+.case-page.case-v2.lx.lx--chapters main :is(.lx-block, .lx-decision, .lx-group) { border-top: 0 !important; padding-top: 0 !important; }
+.case-page.case-v2.lx.lx--chapters main .lx-decision + .lx-decision { margin-top: var(--v2-group-near) !important; }
+.case-page.case-v2.lx.lx--chapters main .lx-block:not(.lx-group) + .lx-block:not(.lx-group) { margin-top: var(--v2-group) !important; }
+
+/* Body paragraphs fill every line; orphan-guard.js handles a lone final character. */
+main p { text-wrap: wrap !important; }
+main p:not(.lx-comp-items) { word-break: normal !important; }
+.case-page.case-v2.lx .lx-comp .lx-comp-items { word-break: normal !important; }
+
+/* Recruiting / HR steps: no rule above any steps list; the 2- and 3-column lists drop their item dividers too. */
+body .rc-steps { border-top: 0 !important; }
+body .rc-steps:is(.rc-steps--2, .rc-steps--3):not(.rc-steps--stack) > li { border-left: 0 !important; border-bottom: 0 !important; }
+
+/* Recruiting: termination modal takes the larger share next to its notes. */
+@media (min-width: 761px) { .rc .rc-split { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); align-items: center; } }
+
+/* All four case heroes centred: eyebrow, title, subtitle and meta. */
+.case-page.case-v2 .lx-hero :is(.eyebrow, h1, p.sub, .lx-meta) { text-align: center; }
+.case-page.case-v2 .lx-hero .lx-meta > div { justify-items: center; }
+
+/* Skills: Back to top gets 80px of air above and below without growing its hit area. */
+.skills-page .skills-footer-top { margin: 84px auto 92px; }
+
+/* About contact: phone and email on one line, no underline; stacked and centred on phones. */
+.about-main .about-outro .about-contact-line { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; column-gap: 2em; margin: var(--v2-space-4) 0 0; font: 300 var(--v2-ui) var(--v2-sans); }
+.about-main .about-outro .about-contact-line a { margin-top: 0; text-decoration: none !important; border-bottom: 0 !important; }
+.about-main .about-outro .about-contact-line a::after { content: none !important; }
+@media (max-width: 480px) { .about-main .about-outro .about-contact-line { flex-direction: column; row-gap: 0; } }
+
+/* Whole cards are click targets on Works and Skills; text stays selectable. */
+[data-card-link] { cursor: pointer; }
+[data-card-link] :is(p, h2, h3, span, strong) { cursor: text; }
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .skills-page .skills-card .skills-media { overflow: hidden; }
+  .skills-page .skills-card .skills-media > * { transition: scale 600ms var(--v2-ease-out); }
+  .skills-page .skills-card:hover .skills-media > * { scale: 1.04; }
+  .home .sk-card .sk-media { overflow: hidden; }
+  .home .sk-card .sk-media > * { transition: scale 600ms var(--v2-ease-out); }
+  .home .sk-card:hover .sk-media > * { scale: 1.04; }
+}
+@media (hover: hover) and (pointer: fine) {
+  body.skills-page .skills-card:hover .link-arrow.link-arrow--ui { color: #000 !important; text-shadow: -.16px 0 0 #000, .16px 0 0 #000; }
+  body.skills-page .skills-card:hover .link-arrow.link-arrow--ui svg { transform: translateX(3px); }
+}
+
+/* One divider standard site-wide (the Recruiting strategy-card rule). */
+:root { --div-rule-c: rgba(24, 24, 24, .14); --div-rule-w: .5px; --div-rule: var(--div-rule-w) solid var(--div-rule-c); }
+body:is(.case-page, .about-page, .skills-page),
+body:is(.case-page, .about-page, .skills-page) :is(.lx, .wx, .wk, .nb, .rc, .hr) {
+  --hair: var(--div-rule-c) !important;
+  --line: var(--div-rule-c) !important;
+  --about-line: var(--div-rule-c) !important;
+  --wk-rule: var(--div-rule-c) !important;
+  --nb-rule: var(--div-rule-c) !important;
+  --v2-hairline: var(--div-rule) !important;
+}
+/* Pills and framed panels keep their own outline tone. */
+.wk .sk-pick, .wk.sk-page .sk-files, .wk .wk-cta--quiet { border-color: #e5e6ee; }
+.nb .nb-card header { border-bottom-color: var(--div-rule-c); }
+.nb .nb-card dl { border-top-color: var(--div-rule-c) !important; }
+.nb .nb-paper .sk-table :is(th, td) { border-bottom-color: var(--div-rule-c) !important; }
+.wx .evidence > .wx-after { border-color: var(--div-rule-c) !important; }
+
+/* Shared contact line (About outro + Home footer): phone and email, 2em apart, no underline. */
+.contact-line { display: flex; flex-wrap: wrap; align-items: center; column-gap: 2em; margin: 0; font: 300 var(--v2-ui) var(--v2-sans); }
+.contact-line a { display: inline-flex; align-items: center; min-block-size: 44px; color: inherit; text-decoration: none !important; border-bottom: 0 !important; }
+.contact-line a::after { content: none !important; }
+@media (hover: hover) { .about-main .contact-line a:hover { color: #000; text-shadow: -.16px 0 0 #000, .16px 0 0 #000; } }
+body.home .site-footer .contact-line, body.home .site-footer .contact-line a { color: #d9d2c8 !important; font: 300 var(--v2-ui) var(--v2-sans) !important; display: inline-flex; }
+body.home .site-footer .contact-line { display: flex; }
+@media (hover: hover) { body.home .site-footer .contact-line a:hover { color: #fff !important; text-shadow: -.16px 0 0 #fff, .16px 0 0 #fff; } }
+@media (max-width: 480px) {
+  .contact-line { flex-direction: column; justify-content: center; }
+  body.home .site-footer .contact-line { align-items: center; align-self: stretch; }
+}
+
+/* Skills cards: copy stacked like the Home skill cards, link under the text. */
+.skills-page .skills-card-copy { display: grid; grid-template-columns: minmax(0, 1fr); row-gap: 0; align-items: start; }
+.skills-page .skills-card-copy > .link-arrow { justify-self: start; margin-top: 14px; }
+
+/* About: approach subtitle centred under its heading. */
+.about-main #approach .center-head > p:not(.eyebrow-s) { text-align: center; }
+
+/* Showcase skill page */
+/* Numbers: one solid black disc with a white numeral everywhere. */
+.nb .nb-num, .nb .nb-step .nb-num, .nb .nb-head .nb-num {
+  display: grid; place-items: center; width: 30px !important; height: 30px !important; margin: 0;
+  border-radius: 50%; background: #111; color: #fff;
+  font: 500 13px/1 "Outfit", var(--v2-sans) !important; letter-spacing: 0; font-variant-numeric: tabular-nums;
+}
+.nb .nb-num span { padding: 0 !important; background: none !important; transform: none !important; }
+.nb .is-gate .nb-num::before { content: none !important; }
+/* Section heads: one column, number on top, everything flush left. */
+.nb .nb-head { display: grid !important; grid-template-columns: minmax(0, 1fr) !important; grid-template-areas: "num" "h2" "lede" !important; justify-items: start !important; text-align: left; margin-left: 0 !important; column-gap: 0 !important; }
+.nb .nb-head .nb-num { margin-bottom: 4px; }
+/* Background notes: three equal centred columns sharing row lines. */
+.nb .nb-notes { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; grid-template-rows: repeat(5, auto); }
+.nb .nb-notes > .nb-note { display: grid !important; grid-row: span 5; grid-template-rows: subgrid; justify-items: center; align-items: start; row-gap: 12px; margin-top: 0 !important; padding-left: 0; border-left: 0; text-align: center; }
+.nb .nb-note .nb-icon { align-self: end; margin-bottom: 0 !important; }
+.nb .nb-note-hand { justify-content: center; margin-top: 0 !important; }
+@media (max-width: 760px) {
+  .nb .nb-notes { grid-template-columns: minmax(0, 1fr) !important; grid-template-rows: none; }
+  .nb .nb-notes > .nb-note { grid-row: auto; grid-template-rows: none; }
+}
+body.nbp .nb .nb-notes .nb-note > p { text-align: center !important; text-wrap: balance !important; word-break: keep-all !important; }
+@media (min-width: 761px) and (max-width: 1199px) {
+  body.nbp .nb .nb-notes .nb-note > p { text-wrap: wrap !important; word-break: normal !important; }
+}
+
+/* Skill sub-pages: Back matches the case-page Back exactly. */
+body.sk-page a.back {
+  top: 30px; left: clamp(16px, 3.4vw, 44px); gap: 9px; height: auto;
+  padding: 10px 18px 10px 14px; border: 0 !important; border-radius: 999px;
+  background: rgba(247, 248, 249, .86) !important; -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
+  color: #111 !important; font: 500 13px/18px Outfit, ui-sans-serif, system-ui, -apple-system, sans-serif, -apple-system, "system-ui", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif !important;
+  letter-spacing: .06em !important; text-transform: none; box-shadow: none;
+}
+body.sk-page a.back svg { width: 18px; height: 18px; stroke: currentColor; transition: transform var(--v2-hover) var(--v2-ease-out); }
+@media (max-width: 760px) { body.sk-page a.back { top: 14px; } }
+@media (hover: hover) and (pointer: fine) {
+  body.sk-page a.back:hover { color: #000 !important; text-shadow: -.16px 0 0 #000, .16px 0 0 #000; }
+  body.sk-page a.back:hover svg { transform: translateX(-3px); }
+}
+body.sk-page a.back:is(:focus-visible, :active) { color: #000 !important; border-color: transparent !important; text-shadow: -.16px 0 0 #000, .16px 0 0 #000; }
+body.sk-page a.back:focus-visible svg { transform: translateX(-3px); }
+
+/* Skill sub-pages: primary CTA stays put; hover/focus swaps to lime with dark ink. */
+body.nbp .nb .nb-cta, body.wk .wk .wk-cta:not(.wk-cta--quiet), .wk .wk-cta:not(.wk-cta--quiet) {
+  transform: none !important;
+  transition: background-color .2s ease, color .2s ease !important;
+}
+body.nbp .nb .nb-cta svg, .wk .wk-cta svg { transform: none !important; transition: none !important; }
+body.nbp .nb .nb-cta:is(:hover, :focus-visible, :active) { background: var(--nb-lime) !important; color: #111 !important; transform: none !important; }
+.wk .wk-cta:not(.wk-cta--quiet):is(:hover, :focus-visible, :active) { background: var(--wk-violet) !important; color: #fff !important; transform: none !important; }
+
+/* Showcase: Skill-files stats all styled like the lead "8 套场景模板". */
+.nb .nb-stats li b { font-size: 72px !important; padding-top: 0 !important; }
+.nb .nb-stats li .nb-hl { --hl: var(--nb-stat-hl) !important; background: var(--hl) 0 76% / 100% 46% no-repeat !important; }
+.nb .nb-stats { --nb-stat-hl: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 40' preserveAspectRatio='none'%3E%3Cfilter id='r' x='-5%25' y='-30%25' width='110%25' height='160%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.03 .5' numOctaves='2' seed='4'/%3E%3CfeDisplacementMap in='SourceGraphic' scale='5'/%3E%3C/filter%3E%3Cg filter='url(%23r)' fill='%23c6f329'%3E%3Cpath fill-opacity='.74' d='M6 14 C60 11 140 9 188 8 C194 9 198 14 196 20 C192 27 186 31 180 32 C130 33 60 35 8 36 C3 30 3 19 6 14 Z'/%3E%3Cpath fill-opacity='.3' d='M150 10 C170 9 186 9 192 11 L190 30 C176 31 162 31 150 31 Z'/%3E%3C/g%3E%3C/svg%3E"); }
+
+/* Showcase closing: same size, weight and colour as the Wanxiang closing, centred. */
+body.nbp .nb .nb-closing > p:first-child { font: 300 var(--v2-body) var(--v2-prose) !important; color: var(--v2-secondary) !important; letter-spacing: -.01em !important; text-align: center !important; }
+
+/* Skill file viewer: fade the code itself instead of painting a white band over it. */
+.sk-viewer.has-more::after, .nb .sk-viewer::after, .nb .sk-viewer.has-more::after { content: none !important; }
+.sk-viewer.has-more pre { -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 36px), transparent) !important; mask-image: linear-gradient(to bottom, #000 calc(100% - 36px), transparent) !important; }
+
+/* Hand-drawn arrows ~18% lighter. */
+.nb .nb-mk { stroke-width: 2.95 !important; }
+.nb .nb-arrow--flow { stroke-width: 2.95 !important; }
+@media (max-width: 760px) { .nb .nb-mk { stroke-width: 2.15 !important; } .nb .nb-arrow--flow { stroke-width: 2.3 !important; } }
+.wk .wk-mk { stroke-width: 1.75 !important; }
+.nb .nb-stats li b { font-weight: 400 !important; color: var(--t1) !important; line-height: .95 !important; }
+.nb .nb-stats li b .nb-hl { padding: 0 .3em !important; }
+
+/* EA skill page */
+body.wk .wk-hero .wk-hero-sub { text-align: center; }
+body.wk #background.wk-section { border-top: 0 !important; margin-top: 46px !important; padding-top: 0 !important; }
+/* Swatches: token name and value on one line. */
+.wk .wk-sw li { display: flex !important; align-items: center; gap: 8px; white-space: nowrap; }
+.wk .wk-sw code { color: var(--wk-muted); }
+/* Type table: more air per row, block centred against the Aa specimen. */
+.wk .wk-type { align-items: center; }
+.wk .wk-type-t :is(td, th) { padding-block: 12px !important; }
+@media (max-width: 760px) { .wk .wk-type-t :is(td, th) { padding-block: 9px !important; } }
+body.wk .wk-caption { text-align: center !important; }
+/* Closing and project nav identical to the Showcase skill page. */
+body.wk section.wk-closing { display: grid !important; justify-items: center !important; gap: 24px !important; margin-top: 0 !important; padding: 64px 0 clamp(64px, 6.7vw, 96px) !important; border: 0 !important; color: #111 !important; font-weight: 400 !important; text-align: center; }
+body.wk section.wk-closing > p:first-child { margin: 0; font: 300 var(--v2-body) var(--v2-prose) !important; color: var(--v2-secondary) !important; letter-spacing: -.01em !important; text-align: center !important; }
+body.wk section.wk-closing mark { padding: 0 .14em !important; background: linear-gradient(#a4ff00, #a4ff00) 0 86% / 100% 52% no-repeat !important; border-radius: 2px 6px 3px 5px / 6px 3px !important; color: inherit; }
+body.wk section.wk-closing mark::before, body.wk section.wk-closing mark::after { content: none !important; }
+body.wk section.wk-closing .wk-sign { display: block !important; margin: 0 !important; color: var(--v2-tertiary) !important; font: 400 22px/27.5px TianCha, "Kaiti SC", STKaiti, cursive !important; letter-spacing: .02em !important; }
+body.wk section.wk-closing .wk-sign svg { display: none; }
+body.wk nav.next { padding: 28px 0 clamp(56px, 6.1vw, 88px) !important; border-top: .5px dashed var(--div-rule-c) !important; color: #111 !important; font-weight: 400 !important; }
+body.wk nav.next .eyebrow { font-weight: 500 !important; line-height: 16.5px !important; letter-spacing: .14em !important; }
+body.wk nav.next a:is(.prev, .nxt) { display: inline !important; gap: 0 !important; }
+body.wk :is(section.wk-closing, nav.next, nav.next > div, nav.next a) { font-family: -apple-system, "system-ui", "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif !important; }
+body.wk nav.next { padding-bottom: clamp(56px, 6.12vw, 88px) !important; }
+body.wk .case-main .wk-hero .wk-hero-sub, body.wk .wk-hero p.wk-hero-sub { text-align: center !important; justify-self: center; }
+@media (max-width: 560px) { .wk .wk-sw li { white-space: normal; flex-wrap: wrap; row-gap: 0; } }
+
+/* EA: flow strip spans the content column. */
+.wk .sk-flow { max-width: none !important; width: 100%; margin-inline: 0 !important; }
+@media (min-width: 761px) { .wk .sk-flow-row { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; } }
+
+/* EA hero background, after WorkOS AuthKit: a blurred radial "horizon" glow (white core,
+   coloured arc band, white rim) with fine horizontal scanlines masked to that band.
+   Recoloured to the EA palette: lime #CEED78 → violet #5742F7 → indigo #252476 tints. */
+.wk .wk-hero::before, .wk .wk-hero::after {
+  inset: auto !important;
+  top: clamp(28px, 3.5vw, 50px) !important;
+  left: 50% !important;
+  width: 120vw !important;
+  height: clamp(620px, 62.5vw, 900px) !important;
+  transform: translateX(-50%);
+}
+.wk .wk-hero::before {
+  /* WorkOS AuthKit hero gradient (blur 10px), every stop mixed 40% toward white per owner. */
+  background: radial-gradient(107% 100% at 50% 0, rgb(255, 255, 255) 0%, rgb(255, 255, 255) 35.19%, rgb(255, 254, 253) 41.38%, rgb(255, 253, 252) 46.33%, rgb(254, 251, 250) 50.27%, rgb(254, 249, 247) 52.77%, rgb(254, 247, 245) 55.09%, rgb(253, 245, 243) 57%, rgb(251, 242, 240) 59.22%, rgb(248, 238, 237) 61.6%, rgb(241, 231, 233) 63.98%, rgb(230, 223, 230) 66.2%, rgb(218, 215, 227) 68.11%, rgb(208, 209, 227) 69.82%, rgb(202, 206, 227) 71.14%, rgb(199, 206, 228) 72.61%, rgb(199, 207, 229) 73.65%, rgb(201, 211, 232) 75.18%, rgb(205, 215, 235) 76.34%, rgb(211, 221, 238) 77.64%, rgb(217, 226, 241) 78.99%, rgb(221, 229, 243) 79.78%, rgb(227, 234, 245) 81.26%, rgb(236, 240, 248) 83.26%, rgb(241, 245, 250) 84.85%, rgb(245, 248, 252) 86.05%, rgb(248, 250, 253) 87.5%, rgb(251, 253, 254) 88.79%, rgb(255, 255, 255) 90.8%, rgb(255, 255, 255) 100%) !important;
+  filter: blur(10px);
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+.wk .wk-hero::after {
+  /* Its bg-pattern overlay: black horizontal lines (≈4.3px on, 9.75px period once scaled to the
+     900px layer), alpha profile sampled from the image and peaking at ≈.40 in the file, ≈.14 as rendered; scaled ×.53 to a ≈.076 peak per owner. */
+  content: "";
+  position: absolute;
+  z-index: -1;
+  background: repeating-linear-gradient(to bottom, #000 0 4.33px, transparent 4.33px 9.75px);
+  -webkit-mask-image: linear-gradient(to bottom, transparent 56%, rgb(0 0 0 / 0.013) 57.8%, rgb(0 0 0 / 0.067) 61%, rgb(0 0 0 / 0.076) 64.2%, rgb(0 0 0 / 0.074) 67.4%, rgb(0 0 0 / 0.067) 70.6%, rgb(0 0 0 / 0.054) 73.8%, rgb(0 0 0 / 0.036) 77%, rgb(0 0 0 / 0.019) 80.3%, rgb(0 0 0 / 0.003) 83.5%, transparent 86.7%);
+  mask-image: linear-gradient(to bottom, transparent 56%, rgb(0 0 0 / 0.013) 57.8%, rgb(0 0 0 / 0.067) 61%, rgb(0 0 0 / 0.076) 64.2%, rgb(0 0 0 / 0.074) 67.4%, rgb(0 0 0 / 0.067) 70.6%, rgb(0 0 0 / 0.054) 73.8%, rgb(0 0 0 / 0.036) 77%, rgb(0 0 0 / 0.019) 80.3%, rgb(0 0 0 / 0.003) 83.5%, transparent 86.7%);
+  pointer-events: none;
+}
+html:has(body.wk), body.wk { overflow-x: clip; }
+/* EA priority list: 16px taller rows, text still centred. */
+.wk .wk-rank li { padding-block: 17px !important; align-items: center !important; }
+
+/* EA flow: each step reads as one line, "a · b". */
+.wk .sk-flow .sk-flow-v { display: block !important; }
+.wk .sk-flow .sk-flow-v > .nw { display: inline; }
+.wk .sk-flow .sk-flow-v > .nw + .nw::before { content: " · "; }
+@media (max-width: 760px) { .wk .sk-flow .sk-flow-v > .nw { white-space: nowrap !important; } }
+/* EA type table: rows follow each token's own line-height, 8px above and below. */
+.wk .wk-type-t :is(td, th) { padding-block: 8px !important; vertical-align: middle; }
+@media (max-width: 760px) { .wk .wk-type-t :is(td, th) { padding-block: 8px !important; } }
+.wk .wk-type-t :is(td:not(.wk-type-s), th) { line-height: 16px !important; }
+.wk .wk-type-t td { border-top-width: 0 !important; box-shadow: inset 0 .5px 0 var(--div-rule-c); }
+
+/* EA follow-ups */
+.wk .wk-gates > li { align-items: center !important; }
+.wk .wk-gates > li > h4 { word-break: keep-all; }
+/* Home skill cards: cover only, the whole cover is the link. */
+.home a.sk-card--cover { display: block; color: inherit; text-decoration: none; cursor: pointer; }
+.home a.sk-card--cover .sk-media { margin-bottom: 0; }
+.home a.sk-card--cover:focus-visible { outline: 2px solid var(--v2-accent); outline-offset: 4px; }
+
+/* LUMOS glass references: image-to-caption gap (48px reviewed, then -10px per owner). */
+.case-page.case-v2.lx .lx-glassref figure > figcaption { margin-top: 38px; }
+
+/* LUMOS: the brick-red annotation text becomes #FF3BA5 on this page only. */
+.case-page.case-v2.lx.lx--chapters { --v2-annotation: #ff3ba5; }
+
+/* Wanxiang #solution: no dividers above or below the Layout block (owner request). */
+.case-page.case-v2.wx #solution > .solution:has(.wx-lo),
+.case-page.case-v2.wx #solution > .solution:has(.wx-lo) + .solution { border-top: 0; }
+
+/* HR Workbench: annotation text in violet on this page only. */
+.case-page.case-v2.lx.rc.hr { --v2-annotation: #8264ee; }
+
+/* EA #system: no top divider (owner request). */
+body.wk section#system.wk-section--key { border-top: 0 !important; }
+
+/* Home footer: phone and email replace the intro line; the right-hand contact list is gone. */
+body.home .site-footer { grid-template-columns: minmax(0, 1fr); }
+body.home .site-footer .footer-contact { display: flex; flex-wrap: wrap; column-gap: 2em; max-width: none; }
+body.home .site-footer .footer-contact a { color: inherit; text-decoration: none !important; border-bottom: 0 !important; white-space: nowrap; }
+body.home .site-footer .footer-contact a::after { content: none !important; }
+@media (hover: hover) { body.home .site-footer .footer-contact a:hover { color: #fff !important; text-shadow: -.16px 0 0 #fff, .16px 0 0 #fff; } }
+
+/* EA hero background ends inside the hero: layers moved up 80px, cut at the hero's bottom and
+   faded over the last 120px; the gradient keeps its own height so the band geometry is unchanged.
+   .sk-flow sits above any hero layer. */
+.wk .wk-hero::before, .wk .wk-hero::after {
+  --wk-bg-h: clamp(620px, 62.5vw, 900px);
+  top: calc(clamp(28px, 3.5vw, 50px) - 80px) !important;
+  bottom: 0 !important;
+  height: auto !important;
+  pointer-events: none;
+}
+.wk .wk-hero::before {
+  background-size: 100% var(--wk-bg-h) !important;
+  background-repeat: no-repeat !important;
+  background-position: top center !important;
+  -webkit-mask-image: linear-gradient(#000 calc(100% - 120px), transparent);
+  mask-image: linear-gradient(#000 calc(100% - 120px), transparent);
+}
+.wk .wk-hero::after {
+  -webkit-mask-image: linear-gradient(to bottom, transparent 56%, rgb(0 0 0 / 0.013) 57.8%, rgb(0 0 0 / 0.067) 61%, rgb(0 0 0 / 0.076) 64.2%, rgb(0 0 0 / 0.074) 67.4%, rgb(0 0 0 / 0.067) 70.6%, rgb(0 0 0 / 0.054) 73.8%, rgb(0 0 0 / 0.036) 77%, rgb(0 0 0 / 0.019) 80.3%, rgb(0 0 0 / 0.003) 83.5%, transparent 86.7%), linear-gradient(#000 calc(100% - 120px), transparent);
+  mask-image: linear-gradient(to bottom, transparent 56%, rgb(0 0 0 / 0.013) 57.8%, rgb(0 0 0 / 0.067) 61%, rgb(0 0 0 / 0.076) 64.2%, rgb(0 0 0 / 0.074) 67.4%, rgb(0 0 0 / 0.067) 70.6%, rgb(0 0 0 / 0.054) 73.8%, rgb(0 0 0 / 0.036) 77%, rgb(0 0 0 / 0.019) 80.3%, rgb(0 0 0 / 0.003) 83.5%, transparent 86.7%), linear-gradient(#000 calc(100% - 120px), transparent);
+  -webkit-mask-size: 100% var(--wk-bg-h), 100% 100%;
+  mask-size: 100% var(--wk-bg-h), 100% 100%;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-composite: source-in;
+  mask-composite: intersect;
+}
+.wk .sk-flow { position: relative; z-index: 2; }
+
+/* Two-line chapter titles (span + span): 4px more leading than the single-line token. */
+.case-page.case-v2 h2:has(> span + span) > span { line-height: 40px !important; }
+@media (max-width: 560px) { .case-page.case-v2 h2:has(> span + span) > span { line-height: calc(1.32em + 4px) !important; } }
+
+/* KPI rows: LUMOS #results and Wanxiang #compare follow Recruiting's .rc-kpis exactly. */
+.case-page.case-v2 :is(.lx--chapters #results .lx-metrics, #compare .metrics.fig) {
+  grid-template-columns: repeat(var(--n, 3), minmax(0, 1fr));
+  column-gap: var(--info-gutter-increase); align-items: stretch;
+  margin-top: var(--v2-block); padding: 0; border: 0;
+}
+.case-page.case-v2 :is(.lx--chapters #results .lx-metrics, #compare .metrics.fig) > div {
+  display: grid; align-content: start; gap: 10px; min-height: 0;
+  padding: 24px clamp(16px, 2.4vw, 32px); border: 0; border-right: .5px solid var(--hair);
+}
+.case-page.case-v2 :is(.lx--chapters #results .lx-metrics, #compare .metrics.fig) > div:first-child { padding-left: 0; }
+.case-page.case-v2 :is(.lx--chapters #results .lx-metrics, #compare .metrics.fig) > div:last-child { padding-right: 0; border-right: 0; }
+.case-page.case-v2 :is(.lx--chapters #results .lx-metrics, #compare .metrics.fig) strong {
+  margin: 0; padding: 0; color: var(--ink); font-family: var(--en); font-size: clamp(40px, 4.4vw, 56px); font-weight: 300; line-height: 1; white-space: nowrap;
+}
+.case-page.case-v2 :is(.lx--chapters #results .lx-metrics, #compare .metrics.fig) strong small { margin-left: 6px; font-family: var(--zh); font-size: 16px; font-weight: 400; }
+.case-page.case-v2 :is(.lx--chapters #results .lx-metrics, #compare .metrics.fig) > div > span { color: var(--ink); font: 500 15px/1.5 var(--zh); }
+/* A word in place of a number: lighter Han glyphs on the same line box as the numerals. */
+.case-page.case-v2 #compare .metrics.fig strong.t { font-family: var(--zh); font-size: clamp(29px, 3.2vw, 40px); line-height: clamp(40px, 4.4vw, 56px); }
+@media (max-width: 560px) {
+  .case-page.case-v2.lx--chapters #results .lx-metrics { grid-template-columns: 1fr; }
+  .case-page.case-v2.lx--chapters #results .lx-metrics > div { padding: 20px 0; border-right: 0; border-bottom: 0; }
+  .case-page.case-v2.lx--chapters #results .lx-metrics > div + div { border-top: .5px solid var(--hair); }
+  .case-page.case-v2 #compare .metrics.fig { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 0; row-gap: 0; }
+  .case-page.case-v2 #compare .metrics.fig > div { padding: 20px 16px 20px 0; border-right: .5px solid var(--hair); }
+  .case-page.case-v2 #compare .metrics.fig > div:nth-child(even) { padding: 20px 0 20px 16px; border-right: 0; }
+  .case-page.case-v2 #compare .metrics.fig > div:nth-child(n + 3) { border-top: .5px solid var(--hair); }
+}

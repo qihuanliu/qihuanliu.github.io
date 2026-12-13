@@ -1,0 +1,136 @@
+@font-face {
+  font-family: "Cover Bricolage";
+  src: url("fonts/bricolage-cover-800.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+}
+
+.skill-cover {
+  --cv-paper: #5058d9;
+  --cv-poster-paper: #5057d9;
+  --cv-ink: #ceed78;
+}
+
+.skill-cover[data-skill-cover="video"] {
+  --cv-paper: #ffda57;
+  --cv-poster-paper: #ffda56;
+  --cv-ink: #332043;
+}
+
+.sk-card .skill-cover, .skills-card .skill-cover {
+  padding: 0;
+  background: var(--cv-paper);
+  color: var(--cv-ink);
+}
+
+.skills-card--ea .skill-cover { aspect-ratio: 8 / 5; }
+
+.skill-cover > .cv-poster, .skill-cover > .cv-art {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.skill-cover > .cv-art {
+  container-type: size;
+  opacity: 0;
+  pointer-events: none;
+  user-select: none;
+}
+
+.cv-canvas {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  width: min(100cqw, calc(100cqh * var(--cv-ratio)));
+  aspect-ratio: var(--cv-ratio);
+  transform: translate(-50%, -50%);
+}
+
+.cv-layer { position: absolute; }
+.cv-base,
+.cv-layer > svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  fill: currentColor;
+}
+
+/* The JPEG supplies the static type and paper; only the small illustration is live. */
+.cv-base { display: none; }
+.cv-patch { background: var(--cv-poster-paper); }
+.skill-cover.cv-poster-failed > .cv-poster { opacity: 0; }
+.skill-cover.cv-poster-failed > .cv-art { opacity: 1; }
+.cv-poster-failed .cv-base { display: block; }
+.cv-poster-failed .cv-patch { display: none; }
+
+.cv-meta, .cv-art-label, .cv-cut-label {
+  font: 500 41px ui-monospace, "SF Mono", Consolas, monospace;
+  letter-spacing: .035em;
+}
+
+.cv-art-label { font-size: 33px; }
+.cv-cut-label { font-size: 23px; }
+.cv-rule { stroke: currentColor; stroke-opacity: .42; stroke-width: 2; }
+.cv-lead { font: italic 300 84px "Fraunces", Georgia, serif; }
+.cv-display { font: 800 209px "Cover Bricolage", system-ui, sans-serif; letter-spacing: -.008em; }
+[data-skill-cover="video"] .cv-display { font-size: 252px; }
+
+.cv-curve { transform-origin: center 94.23%; transform: scaleY(.68); }
+.cv-pen {
+  --cv-pull-start: 51.93%;
+  --cv-pull-end: -37.33%;
+  transform: translateY(var(--cv-pull-start));
+}
+.cv-stickers {
+  --cv-pull-start: 31.68%;
+  --cv-pull-end: -22.77%;
+  transform: translateY(var(--cv-pull-start));
+}
+.cv-cut { opacity: 0; }
+.cv-playhead { transform: translateX(-1090.625%); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .skill-cover.cv-ready > .cv-art { opacity: 1; }
+  .cv-art :is(.cv-curve, .cv-pen, .cv-stickers, .cv-cut, .cv-playhead) {
+    animation: var(--cv-story) 2.6s infinite both paused;
+  }
+  .cv-playing .cv-art :is(.cv-curve, .cv-pen, .cv-stickers, .cv-cut, .cv-playhead) {
+    animation-play-state: running;
+    will-change: transform;
+  }
+  .cv-playing .cv-art .cv-cut { will-change: opacity; }
+  .cv-playing .cv-art .cv-playhead { will-change: transform, opacity; }
+  .cv-curve { --cv-story: cv-pull-curve; }
+  :is(.cv-pen, .cv-stickers) { --cv-story: cv-pull-detail; }
+  .cv-cut { --cv-story: cv-preview-cut; }
+  .cv-playhead { --cv-story: cv-edit-sweep; }
+}
+
+@keyframes cv-pull-curve {
+  0%, 100% { transform: scaleY(.68); animation-timing-function: cubic-bezier(.27,.58,.24,1); }
+  46% { transform: scaleY(1.23); animation-timing-function: cubic-bezier(.42,.07,.45,1); }
+}
+
+@keyframes cv-pull-detail {
+  0%, 100% { transform: translateY(var(--cv-pull-start)); animation-timing-function: cubic-bezier(.27,.58,.24,1); }
+  46% { transform: translateY(var(--cv-pull-end)); animation-timing-function: cubic-bezier(.42,.07,.45,1); }
+}
+
+@keyframes cv-preview-cut {
+  0%, 31%, 89%, 100% { opacity: 0; }
+  36%, 83% { opacity: 1; }
+}
+
+@keyframes cv-edit-sweep {
+  0% { transform: translateX(-1090.625%); opacity: 1; animation-timing-function: cubic-bezier(.34,.38,.62,1); }
+  84% { transform: translateX(0); opacity: 1; }
+  90% { transform: translateX(0); opacity: 0; }
+  91% { transform: translateX(-1090.625%); opacity: 0; }
+  100% { transform: translateX(-1090.625%); opacity: 1; }
+}

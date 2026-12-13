@@ -1,0 +1,73 @@
+/* Site-wide scroll motion: one set of tokens, one entrance per element (assets/motion.js).
+   Only opacity and transform properties move. Content is visible by default; motion.js hides
+   an element only while it is still below the fold, and reduced motion turns everything off. */
+:root {
+  --m-ease: cubic-bezier(.22, 1, .36, 1);
+  --m-dur-text: 650ms;   /* copy: fade + rise, one block per run of copy */
+  --m-dur-card: 600ms;   /* cards, metrics, diagrams: fade + rise */
+  --m-dur-art: 600ms;    /* cards whose artwork animates itself: fade only */
+  --m-dur-media: 800ms;  /* in-article screenshots: fade + settle */
+  --m-dur-cover: 900ms;  /* covers without scroll timelines: fade + settle */
+  --m-dur-drift: 700ms;  /* covers with parallax: fade only */
+  --m-dur-first: 280ms;  /* the only first-screen entrance (Home wordmark) */
+  --m-y-text: 8px;
+  --m-y-card: 12px;
+  --m-scale-media: 1.02;
+  --m-scale-cover: 1.04;
+  --m-stagger: 70ms;     /* between peers of one card / metric row */
+  --m-stagger-max: 4;    /* steps, i.e. ≤ 280ms */
+  --m-dur-fade-quick: 320ms; /* opacity of stacked LUMOS research blocks on phones (rise stays 600ms) */
+  --m-trigger: .96;      /* entrances start when an element's top crosses 96% of the viewport height */
+  --m-trigger-phone: 24; /* ≤ 760px wide: start 24px before the element enters */
+  --m-trigger-lead: .25; /* Home video covers (no fade) trigger their story a quarter screen early */
+  --m-parallax: 12px;    /* frame drift each way */
+}
+
+/* Clip wrapper motion.js puts around case-page images, so the settle scale and parallax stay inside the frame. */
+main .mm-shell {
+  position: relative;
+  display: block;
+  min-inline-size: 0;
+  inline-size: 100%;
+  overflow: hidden;
+}
+main .mm-shell > picture,
+main .mm-shell img { display: block; }
+
+/* Preserve the placement of these responsive images after wrapping them. */
+@media (max-width: 760px) {
+  .case-page main .rc-eval-comparison > .mm-shell { display: none; }
+  .case-page main .rc-eval-panels > .mm-shell + .mm-shell img { object-position: right center; }
+  .case-page.hr main .hr-rs2-list > li > .mm-shell { grid-area: 3 / 1; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Waiting below the fold; removed the moment its entrance starts. */
+  /* .001 rather than 0: the browser keeps painting and decoding it, so the reveal costs no frame. */
+  html.m-on .m-wait:not(:focus-within) { opacity: .001 !important; }
+
+  /* First screen: the Home wordmark settles in ≤ 300ms, nothing else on load animates. */
+  .home .hx-in { animation-duration: var(--m-dur-first); animation-timing-function: var(--m-ease); }
+  .home .hx-row--2 .hx-in { animation-delay: 0s; }
+
+  /* Gentle parallax on a few large covers. The whole frame drifts (±12px) rather than the image inside it,
+     so the image is never overscanned or cropped and no edge can show. */
+  @supports (animation-timeline: view()) {
+    .home :is(.story, .work-index) .story-media,
+    .case-page :is(.lx-hero-cover, .rc-hero-cover, .cover--img) {
+      animation: m-parallax linear both;
+      animation-timeline: view();
+      animation-range: cover;
+    }
+  }
+}
+
+@keyframes hx-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@keyframes m-parallax {
+  from { translate: 0 var(--m-parallax); }
+  to { translate: 0 calc(-1 * var(--m-parallax)); }
+}
+
+@media print {
+  html.m-on .m-wait { opacity: 1 !important; }
+}
