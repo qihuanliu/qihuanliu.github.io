@@ -111,7 +111,6 @@ body { font: 400 var(--v2-body) var(--en); }
 :is(.case-page.case-v2 :is(.lx-closing, .closing), .nb .nb-closing, .wk .wk-closing) p {
   text-align: center;
 }
-.prose-end { white-space: nowrap; }
 
 /* Inline prose is not a sibling label, even inside labeled cards. */
 :is(.home p:not(.hx-status, .bridge-tags, .section-label),
@@ -119,8 +118,7 @@ body { font: 400 var(--v2-body) var(--en); }
     .about-main :is(.about-bio p, .center-head h2 + p, .approach-grid p, .journey-copy, .impact-item .detail),
     .case-page.case-v2 p:not(.eyebrow, .label),
     .nb p:not(.nb-label, .nb-num, .nb-hand, .nb-receipt p, .nb-flow-v, .nb-eq, .sk-files-group p),
-    .wk .case-main p:not(.wk-hand, .wk-label, .wk-tk-n, .wk-tk-k, .wk-aa, .wk-type-name, .sk-files-group p)) span,
-span.prose-end {
+    .wk .case-main p:not(.wk-hand, .wk-label, .wk-tk-n, .wk-tk-k, .wk-aa, .wk-type-name, .sk-files-group p)) span {
   color: inherit !important;
   font: inherit !important;
   letter-spacing: inherit !important;
@@ -141,8 +139,6 @@ span.prose-end {
 /* Widen the gutters between information modules, not their vertical rhythm. */
 :root { --info-gutter-increase: 20px; }
 .grid-3 { column-gap: calc(28px + var(--info-gutter-increase)); }
-.grid-4 { column-gap: calc(clamp(20px, 3vw, 34px) + var(--info-gutter-increase)); }
-.grid-2 { column-gap: calc(28px + var(--info-gutter-increase)); }
 .wx .grid-3.wx-val {
   --wx-value-gutter: calc(clamp(40px, 5vw, 64px) + var(--info-gutter-increase));
   column-gap: var(--wx-value-gutter);
@@ -156,8 +152,7 @@ span.prose-end {
   .wx .wx-split { column-gap: calc(clamp(32px, 4vw, 56px) + var(--info-gutter-increase)); }
   .about-main .approach-grid { column-gap: calc(var(--v2-group-near) + var(--info-gutter-increase)); }
   .lx :is(.lx-research, .lx-derive, .lx-spec) { column-gap: calc(clamp(20px, 3vw, 34px) + var(--info-gutter-increase)); }
-  .lx :is(.lx-feats, .lx-compare, .lx-research-media, .lx-vis-pair, .lx-vis-duo, .lx-vis-color),
-  .lx .lx-gallery:not(.lx-gallery--stack, .lx-gallery--fw), .lx #ix-a .lx-grid2 {
+  .lx :is(.lx-feats, .lx-compare, .lx-research-media, .lx-vis-pair, .lx-vis-duo, .lx-vis-color) {
     column-gap: calc(24px + var(--info-gutter-increase));
   }
   .lx .lx-gallery--fw { column-gap: calc(clamp(24px, 3vw, 36px) + var(--info-gutter-increase)); }
@@ -171,10 +166,7 @@ span.prose-end {
   .nb .nb-notes { column-gap: calc(48px + var(--info-gutter-increase)); }
 }
 @media (min-width: 761px) {
-  :is(.home, .sk-page) .sk-cards, .sk-page .sk-tokens { column-gap: calc(clamp(28px, 3.4vw, 48px) + var(--info-gutter-increase)); }
-  .rc .rc-pair, .hr :is(.hr-pair, .hr-trio, .rc-step-figpair) {
-    column-gap: calc(clamp(16px, 2.4vw, 28px) + var(--info-gutter-increase));
-  }
+  :is(.home, .sk-page) .sk-cards { column-gap: calc(clamp(28px, 3.4vw, 48px) + var(--info-gutter-increase)); }
   .rc .rc-split { column-gap: calc(clamp(24px, 4vw, 56px) + var(--info-gutter-increase)); }
   .hr .hr-rs2-list { column-gap: calc(clamp(12px, 1.6vw, 20px) + var(--info-gutter-increase)); }
   .wk .wk-challenges { column-gap: calc(clamp(18px, 3vw, 36px) + var(--info-gutter-increase)); }
@@ -182,14 +174,12 @@ span.prose-end {
   .nb .nb-method { column-gap: calc(var(--s3) + var(--info-gutter-increase)); }
   .nb .nb-tpls { column-gap: calc(22px + var(--info-gutter-increase)); }
 }
-@media (min-width: 961px) {
-  .sk-page .sk-pkgs { column-gap: calc(clamp(28px, 3.4vw, 48px) + var(--info-gutter-increase)); }
-}
 @media (min-width: 561px) {
   .lx .lx-goals { column-gap: calc(clamp(28px, 3.4vw, 48px) + var(--info-gutter-increase)); }
-  .rc .lx-goals.rc-goals5 { column-gap: calc(clamp(20px, 2.4vw, 28px) + var(--info-gutter-increase)); }
-  .rc .rc-steps, .sk-page .sk-steps { column-gap: var(--info-gutter-increase); }
-  .rc #results .rc-kpis, .rc .rc-eval3, .lx :is(.lx-metrics, .lx-comps), .nb .nb-stats { column-gap: var(--info-gutter-increase); }
+  .rc .rc-steps { column-gap: var(--info-gutter-increase); }
+  .rc #results .rc-kpis,
+.lx :is(.lx-metrics, .lx-comps),
+.nb .nb-stats { column-gap: var(--info-gutter-increase); }
 }
 
 .nb .nb-formula .nb-eq-note,

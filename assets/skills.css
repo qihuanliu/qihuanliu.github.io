@@ -121,12 +121,6 @@
   border-width: 1px 1px 0 0;
   transform: rotate(45deg);
 }
-.skills-footer-kicker {
-  font-size: 11px;
-  font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: .15em;
-}
 
 .skills-hero h1 {
   grid-row: 2;
@@ -414,7 +408,6 @@
     pointer-events: visiblePainted;
     cursor: grab;
   }
-  .skills-shape[data-dragging] use { cursor: grabbing; }
   .skills-shape svg, .skills-shape use { touch-action: none; }
 }
 
@@ -559,12 +552,10 @@
   line-break: strict;
   text-wrap: pretty;
 }
-.skills-card-note > span { white-space: nowrap; }
 .skills-page :is(.skills-open, .skills-footer-top, .skill-cta):focus-visible {
   outline: 2px solid var(--v2-accent);
   outline-offset: 3px;
 }
-.skills-open:is(:focus-visible, :active) { background: #f0eeea; }
 .skills-page .link-arrow.skill-cta {
   font: 500 var(--v2-ui) var(--v2-sans);
   transition: background-color var(--v2-feedback) var(--v2-ease-out), border-color var(--v2-feedback) var(--v2-ease-out);
